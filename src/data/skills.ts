@@ -1,0 +1,32 @@
+import type { Skill } from "../types";
+
+export const skills: Skill[] = [
+  { name: 'React.js', category: 'Frontend' },
+  { name: 'Redux', category: 'Frontend' },
+  { name: 'Tailwind CSS', category: 'Frontend' },
+  { name: 'Bootstrap', category: 'Frontend' },
+  { name: 'Jquery', category: 'Frontend' },
+  { name: 'React Router', category: 'Frontend' },
+  { name: 'AWS EC2', category: 'Cloud & DevOps' },
+  { name: 'Firebase', category: 'Cloud & DevOps' },
+  { name: 'CloudWatch', category: 'Cloud & DevOps' },
+  { name: 'AWS App Runner', category: 'Cloud & DevOps' },
+  { name: 'JavaScript', category: 'Languages' },
+  { name: 'TypeScript', category: 'Languages' },
+  { name: 'Java', category: 'Languages' },
+  { name: 'HTML', category: 'Languages' },
+  { name: 'CSS', category: 'Languages' },
+  { name: 'Express.js', category: 'Backend' },
+  { name: 'Nest.js', category: 'Backend' },
+  { name: 'Node.js', category: 'Backend' },
+  { name: 'MongoDB', category: 'Databases' },
+  { name: 'PostgreSQL', category: 'Databases' },
+  { name: 'Git & Github', category: 'Tools' },
+  { name: 'Docker', category: 'Cloud & DevOps' },
+  { name: 'Docker Compose', category: 'Cloud & DevOps' },
+  { name: 'RESTful API', category: 'Backend' },
+  { name: 'Postman', category: 'Tools' },
+  { name: 'Swagger', category: 'Tools' },
+  { name: 'Jest.js', category: 'Tools' },
+  { name: 'Gulp.js', category: 'Tools' }
+];
