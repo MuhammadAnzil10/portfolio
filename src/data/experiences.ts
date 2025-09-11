@@ -15,7 +15,7 @@ export const experiences: Experience[] = [
   },
   {
     role: 'MERN Full Stack Developer Intern',
-    company: 'Self-Employed',
+    company: 'Brototype',
     duration: 'Feb 2023 - Feb 2024',
     location: 'Kochi, Kerala'
   }
