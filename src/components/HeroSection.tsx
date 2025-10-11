@@ -49,7 +49,7 @@ const HeroSection: React.FC = () =>
             onClick={(e) => e.stopPropagation()} // prevent closing when clicking inside PDF
           >
             <iframe
-              src="/muhammad_anzil_resume.pdf"
+              src="/anzil_resume.pdf"
               title="Resume"
               className="w-full h-full"
             />
